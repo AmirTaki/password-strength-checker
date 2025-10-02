@@ -71,3 +71,13 @@ form .field .showBtn {
     display: none;
     user-select: none;
 }
+
+
+form .indicator span {
+    position: relative;
+    height: 100%;
+    width : 100%;
+    background: lightgray;
+    border-radius: 5px;
+
+}
