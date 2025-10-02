@@ -63,6 +63,21 @@ const trigger = () => {
             text.classList.remove('strong')
             
         }
+
+
+        showBtn.style.display = 'block'
+        showBtn.addEventListener('click', () => {
+            if(input.type = 'password'){
+                input.type = 'text'
+                showBtn.textContent = 'HIDE'
+                showBtn.style.color = "#23ad5c"
+            }
+            else {
+                input.type = 'password'
+                showBtn.textContent = 'SHOW'
+                showBtn.style.color = "#000"
+            }
+        })
     
     }
 }
