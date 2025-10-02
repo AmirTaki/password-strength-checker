@@ -80,4 +80,9 @@ const trigger = () => {
         })
     
     }
+    else {
+        indicator.style.display = 'none'
+        text.style.display = 'none';
+        showBtn.strong.display = 'none'
+    }
 }
