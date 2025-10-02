@@ -54,3 +54,8 @@ form .field input {
     font-size: 17px;
     transition: all .3s;
 }
+
+form .field input:focus {
+    border-color: #27ae60;
+    box-shadow: inset0 0 3px #2fd072;
+}
