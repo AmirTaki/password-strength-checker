@@ -59,7 +59,8 @@ const trigger = () => {
             text.classList.add('string')
         }
         else {
-        
+            strong.classList.remove('active')
+            text.classList.remove('strong')
             
         }
     
