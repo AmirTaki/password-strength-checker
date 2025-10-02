@@ -36,10 +36,14 @@ const trigger = () => {
                 (input.value.match(regExpWeak) && input.value.match(regExpStrong)) 
             )
         ){
-
+            medium.classList.add('active')
+            text.textContent = 'Your password is medium'
+            text.classList.add('medium')
         }
         else {
-            
+            medium.classList.remove('active');
+            text.classList.remove('medium')
+
         }
     
     }
