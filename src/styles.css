@@ -29,3 +29,9 @@ html, body {
     font-weight: 600;
     line-height: 33px;
 }
+
+
+.container form {
+    max-width: 20px 5px 10px 5px;
+    position: relative;
+}
