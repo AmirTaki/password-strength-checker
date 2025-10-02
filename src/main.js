@@ -5,3 +5,7 @@ const medium = document.querySelector('.medium')
 const strong = document.querySelector('.strong')
 const text = document.querySelector('.text')
 const showBtn = document.querySelector('.showBtn')
+
+
+let regExWeak = /[a-z]/ ;
+let regExMedium = /\d+/;
