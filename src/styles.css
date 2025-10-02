@@ -94,3 +94,13 @@ form .indicator span.active:before{
     width: 100%;
     border-radius: 5px;
 }
+
+.indicator span.weak:before {
+    background-color: #ff4757;
+}
+.indicator span.medium:before {
+    background-color: orange;
+}
+.indicator span.strong:before {
+    background-color: #23ad5c;
+}
