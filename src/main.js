@@ -10,3 +10,11 @@ const showBtn = document.querySelector('.showBtn')
 let regExpWeak = /[a-z]/ ;
 let regExpMedium = /\d+/;
 let regExpString = /.[!,@,#,$,%,^,&,*,?,_,~,-,(,)]/;
+
+
+const trigger = () => {
+    if (input.value != ''){
+        indicator.style.display = 'block'
+        indicator.style.display = 'flex'
+    } 
+}
