@@ -9,7 +9,7 @@ const showBtn = document.querySelector('.showBtn')
 
 let regExpWeak = /[a-z]/ ;
 let regExpMedium = /\d+/;
-let regExpString = /.[!,@,#,$,%,^,&,*,?,_,~,-,(,)]/;
+let regExpStrong = /.[!,@,#,$,%,^,&,*,?,_,~,-,(,)]/;
 
 
 const trigger = () => {
@@ -18,10 +18,13 @@ const trigger = () => {
         indicator.style.display = 'flex'
 
         if(input.value.length <= 3 && (input.value.match(regExpWeak) || input.value.match(regExpMedium) || input.value.match(regExpStrong))){
+        
             weak.classList.add('active')
             text.style.display = 'block'
             text.textContent = 'Your Password is too week';
             text.classList.add('weak')
         }
-    } 
+        
+    
+    }
 }
