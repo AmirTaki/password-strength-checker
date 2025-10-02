@@ -16,5 +16,12 @@ const trigger = () => {
     if (input.value != ''){
         indicator.style.display = 'block'
         indicator.style.display = 'flex'
+
+        if(input.value.length <= 3 && (input.value.match(regExpWeak) || input.value.match(regExpMedium) || input.value.match(regExpStrong))){
+            weak.classList.add('active')
+            text.style.display = 'block'
+            text.textContent = 'Your Password is too week';
+            text.classList.add('weak')
+        }
     } 
 }
