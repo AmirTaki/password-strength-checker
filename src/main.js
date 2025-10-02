@@ -25,7 +25,7 @@ const trigger = () => {
         
             weak.classList.add('active')
             text.style.display = 'block'
-            text.textContent = 'Your Password is too week';
+            text.textContent = 'Your password is too week';
             text.classList.add('weak')
         }
 
@@ -44,6 +44,23 @@ const trigger = () => {
             medium.classList.remove('active');
             text.classList.remove('medium')
 
+        }
+
+        if(
+            input.value.length >= 6 && 
+            input.value.match(regExpWeak) &&
+            input.value.match(regExpMedium) &&
+            input.value.match(regExpStrong)
+        ){
+            weak.classList.add('active')
+            medium.classList.add('active')
+            strong.classList.add("active")
+            text.textContent = 'Your password is strong'
+            text.classList.add('string')
+        }
+        else {
+        
+            
         }
     
     }
