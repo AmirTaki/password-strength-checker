@@ -7,5 +7,6 @@ const text = document.querySelector('.text')
 const showBtn = document.querySelector('.showBtn')
 
 
-let regExWeak = /[a-z]/ ;
-let regExMedium = /\d+/;
+let regExpWeak = /[a-z]/ ;
+let regExpMedium = /\d+/;
+let regExpString = /.[!,@,#,$,%,^,&,*,?,_,~,-,(,)]/;
