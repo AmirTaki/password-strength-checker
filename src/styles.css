@@ -57,5 +57,17 @@ form .field input {
 
 form .field input:focus {
     border-color: #27ae60;
-    box-shadow: inset0 0 3px #2fd072;
+    box-shadow: inset 0 0 3px #2fd072;
+}
+
+form .field .showBtn {
+    position: absolute;
+    right: 10px;
+    top:50%;
+    transform: translateY(-50%);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: none;
+    user-select: none;
 }
